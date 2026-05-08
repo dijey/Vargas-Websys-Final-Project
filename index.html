@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Store | WebSys 1 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>VARGS PC LAPTOP E-SHOP</h1>
+        <div class="cart-icon">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Product Listing Section -->
+        <section id="product-list" class="products-grid">
+            <!-- Products will be injected here by JS -->
+        </section>
+
+        <!-- Shopping Cart Section -->
+        <aside id="shopping-cart" class="cart-sidebar">
+            <h2>Your Cart</h2>
+            <div id="cart-items">
+                <p class="empty-msg">Your cart is empty.</p>
+            </div>
+            
+            <div class="cart-summary">
+                <p>Total: $ <span id="cart-total">0</span></p>
+                <button id="clear-cart" class="btn-clear">Clear Cart</button>
+                <button id="checkout-btn" class="btn-checkout">Checkout</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="data.js"></script>
+</body>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</html>
